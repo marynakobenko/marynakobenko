@@ -5,7 +5,9 @@
 - `dzherelo/` є джерелом: `index.html`, `vidhuky.js`, `img/`, `cert/`. Правки робити лише тут.
 - `docs/` є готовим сайтом на https://marynakobenko.com.ua/. Його збирає скрипт, руками не правити.
 - Зібрати: `python3 -I zapusk.py dzherelo marynakobenko.com.ua nova && rm -rf docs && mv nova docs`
-- Публікувати (зберігати `docs/` у головну гілку) лише після слова Марини «публікуй».
+- Сайт показує GitHub Pages з гілки `gh-pages`, у ній лежить лише вміст `docs/`.
+- Опублікувати: зберегти зміни в `main`, потім `git subtree split --prefix docs -b nova-gh` і `git push origin nova-gh:gh-pages`.
+  Файл `CNAME` не видаляти: це адреса сайту. Публікувати лише після слова Марини «публікуй».
 
 ## Правила змісту
 
