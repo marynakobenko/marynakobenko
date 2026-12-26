@@ -161,7 +161,7 @@ const EN=/*JSON*/{
 "клієнтка, працює з Мариною з 2022 року":"Client, working with Maryna since 2022",
 "відгук про роботу з Мариною":"Review of working with Maryna",
 "Психологічна допомога онлайн або очно в Ужгороді":"Psychological help online or in person in Uzhhorod",
-"Пишіть у будь-який час у зручний для вас месенджер, відповім, щойно зможу.":"Write at any time in the messenger that suits you, and I will reply as soon as I can.",
+"Пишіть у будь-який час у зручний для вас месенджер. Я обов'язково відповім, щойно зможу.":"Write at any time in the messenger that suits you. I will be sure to reply as soon as I can.",
 "Перший крок — просто написати":"The first step is simply to write",
 "Онлайн або очно в Ужгороді":"Online or in person in Uzhhorod",
 "Особиста терапія: повний перелік тем":"Individual therapy: full list of topics",
