@@ -7,7 +7,7 @@
 - Зібрати: `python3 -I zapusk.py dzherelo marynakobenko.com.ua nova && rm -rf docs && mv nova docs`
 - Сайт показує GitHub Pages з гілки `gh-pages`, у ній лежить лише вміст `docs/`.
 - Опублікувати: зберегти зміни в `main`, потім `git subtree split --prefix docs -b nova-gh` і `git push origin nova-gh:gh-pages`.
-  Файл `CNAME` не видаляти: це адреса сайту. Публікувати лише після слова Марини «публікуй».
+  Файл `CNAME` не видаляти: це адреса сайту. Файл `dzherelo/google….html` теж: це підтвердження для Google. Публікувати лише після слова Марини «публікуй».
 
 ## Правила змісту
 

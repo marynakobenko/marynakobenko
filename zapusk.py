@@ -212,6 +212,10 @@ def main(src, domain, out, with_en=False):
     # для GitHub Pages: адреса сайту і вимкнена зайва обробка файлів
     (out / "CNAME").write_text(domain + "\n")
     (out / ".nojekyll").write_text("")
+    # підтвердження власниці для Google і Bing: без цих файлів доступ до їхньої статистики зникне
+    for pattern in ("google*.html", "BingSiteAuth.xml"):
+        for f in src.glob(pattern):
+            shutil.copyfile(f, out / f.name)
     # відкрито всім пошуковикам і чат-ботам (Googlebot, OAI-SearchBot, Claude-SearchBot та іншим)
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {base}sitemap.xml\n")
     alt = "".join(f'    <xhtml:link rel="alternate" hreflang="{k}" href="{u}"/>\n' for k, u in url.items()) if with_en else ""
