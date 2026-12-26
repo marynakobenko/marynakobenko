@@ -25,8 +25,8 @@ a{color:#2F4C78}a:hover{color:#1E2A38}
 button{font:inherit;cursor:pointer}
 .bar{position:sticky;top:0;z-index:5;background:#EEF3F8}
 section[id]{scroll-margin-top:71px}
-.nb{max-width:1240px;margin:0 auto;padding:44px 40px;display:flex;flex-direction:column;gap:32px}.nr{display:flex;flex-wrap:wrap;gap:32px}.nr>div{flex:1 1 210px;border-left:2px solid #DCE6F2;padding:4px 0 4px 24px;display:flex;flex-direction:column;gap:8px}.nr b{font-weight:600;font-size:44px;line-height:1.1;letter-spacing:-.02em;color:#2F4C78;font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}.nr span{color:#4A6587;font-size:15px;line-height:1.4}
-@media (max-width:600px){.nb,.nr{gap:28px 16px}.nr>div{flex:1 1 calc(50% - 8px);min-width:0;box-sizing:border-box;padding-left:14px}.nr b{font-size:32px}}
+.nr{max-width:1240px;margin:0 auto;padding:44px 40px;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}.nr>div{border-left:2px solid #DCE6F2;padding:4px 0 4px 24px;display:flex;flex-direction:column;gap:8px}.nr b{font-weight:600;font-size:44px;line-height:1.1;letter-spacing:-.02em;color:#2F4C78;font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}.nr span{max-width:260px;color:#4A6587;font-size:15px;line-height:1.4}
+@media (max-width:900px){.nr{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:600px){.nr{gap:28px 16px}.nr>div{padding-left:14px}.nr b{font-size:32px}}
 @media (max-width:1100px){.bar{position:static}section[id]{scroll-margin-top:0}}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -83,18 +83,13 @@ html{scroll-behavior:smooth}
   </section>
 
   <!-- РОЗДІЛ: ЦИФРИ --><section style="background: #FFFFFF">
-    <div class="nb">
-      <div class="nr">
-        <div><b>6&#8239;500+</b><span>годин консультацій</span></div>
-        <div><b>1&#8239;480+</b><span>годин підтвердженого навчання</span></div>
-        <div><b>26</b><span>дипломів і сертифікатів</span></div>
-        <div><b>7</b><span>років досвіду</span></div>
-      </div>
-      <div class="nr">
-        <div><b>161</b><span>клієнт з індивідуальними запитами</span></div>
-        <div><b>9 років</b><span>наймолодша клієнтка</span></div>
-        <div><b>67 років</b><span>найстарша клієнтка</span></div>
-      </div>
+    <div class="nr">
+      <div><b>6&#8239;500+</b><span>годин консультацій</span></div>
+      <div><b>1&#8239;480+</b><span>годин підтвердженого навчання</span></div>
+      <div><b>26</b><span>дипломів і сертифікатів</span></div>
+      <div><b>7</b><span>років досвіду</span></div>
+      <div><b>161</b><span>клієнт з індивідуальними запитами</span></div>
+      <div><b>9–67</b><span>років: вік моїх клієнтів, від наймолодших до найстарших</span></div>
     </div>
   </section>
 
