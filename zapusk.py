@@ -16,6 +16,8 @@ TITLE = "Психолог-психотерапевт в Ужгороді та о
 LD_EN = {
     "Психолог-психотерапевт": "Psychologist and psychotherapist",
     "Марина Кобенко, психолог-психотерапевт": "Maryna Kobenko, psychologist and psychotherapist",
+    "Психологічна допомога": "Psychological help",
+    "Психологічна підтримка": "Psychological support",
     "Гештальт-терапія": "Gestalt therapy",
     "Емоційно-фокусована терапія": "Emotion-focused therapy",
     "Робота з сім'ями": "Work with families",
