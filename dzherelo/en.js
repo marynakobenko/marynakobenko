@@ -28,7 +28,7 @@ const EN=/*JSON*/{
 "дипломів і сертифікатів":"diplomas and certificates",
 "років досвіду":"years of experience",
 "клієнт з індивідуальними запитами":"clients with individual requests",
-"вік моїх клієнтів, років":"age of my clients, years",
+"років, вік моїх клієнтів":"years, the age of my clients",
 "З чим я працюю":"What I work with",
 "Індивідуальна терапія, робота з парами та підтримка компаній — онлайн або очно в Ужгороді. До мене можна звернутися, якщо ви потребуєте індивідуальної психотерапії або шукаєте сімейного психолога чи психолога для підлітка.":"Individual therapy, work with couples and support for companies, online or in person in Uzhhorod. You can turn to me if you need individual psychotherapy or are looking for a family psychologist or a psychologist for a teenager.",
 "Особиста терапія":"Individual therapy",
