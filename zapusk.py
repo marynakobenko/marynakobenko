@@ -18,10 +18,15 @@ LD_EN = {
     "Марина Кобенко, психолог-психотерапевт": "Maryna Kobenko, psychologist and psychotherapist",
     "Гештальт-терапія": "Gestalt therapy",
     "Емоційно-фокусована терапія": "Emotion-focused therapy",
+    "Робота з сім'ями": "Work with families",
+    "Робота з підлітками": "Work with teenagers",
+    "Панічні атаки": "Panic attacks",
+    "Самооцінка": "Self-esteem",
     "Кризове консультування": "Crisis counselling",
     "Ужгород": "Uzhhorod",
-    "Індивідуальна терапія, робота з парами та підтримка компаній, онлайн або очно в Ужгороді.":
-        "Individual therapy, work with couples and support for companies, online or in person in Uzhhorod.",
+    "Індивідуальна терапія, робота з парами та підтримка компаній, онлайн або очно в Ужгороді. Сімейний психолог, психолог для пар, психолог для підлітка.":
+        "Individual therapy, work with couples and support for companies, online or in person in Uzhhorod. "
+        "Family psychologist, psychologist for couples, psychologist for teenagers.",
 }
 CYR = re.compile("[а-яіїєґ]", re.I)
 esc = html.escape
